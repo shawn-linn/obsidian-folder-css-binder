@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="450" viewBox="0 0 1080 450" role="img" aria-label="Folder Styles workflow illustration with sample folders">
+<rect width="1080" height="450" rx="20" fill="#eff2f6"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#202638">
+<text x="44" y="54" font-size="20" font-weight="600">Folder Styles</text>
+<text x="1036" y="54" font-size="14" fill="#64748b" text-anchor="end">ILLUSTRATION  /  SAMPLE DATA</text>
+<rect x="40" y="85" width="480" height="325" rx="15" fill="white"/>
+<text x="66" y="132" font-weight="600" font-size="21">Folder bindings</text>
+<rect x="385" y="105" width="110" height="37" rx="8" fill="#5b4eb5"/>
+<text x="440" y="129" text-anchor="middle" font-size="15" fill="white">+ Add rule</text>
+<g transform="translate(65 164)">
+<rect width="430" height="66" rx="8" fill="#eeecfc"/>
+<path d="M16 24h10l4 4h12v17H16z" fill="none" stroke="#756ab5" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="28" font-size="16" font-weight="600">Articles</text><text x="56" y="48" font-size="14" fill="#606a7c">fresh-reading.css</text>
+<rect x="368" y="22" width="43" height="23" rx="12" fill="#685bc3"/><circle cx="399" cy="33.5" r="8.5" fill="white"/></g>
+<g transform="translate(65 240)">
+<rect width="430" height="66" rx="8" fill="#f6f7fa"/>
+<path d="M16 24h10l4 4h12v17H16z" fill="none" stroke="#756ab5" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="28" font-size="16" font-weight="600">Journal</text><text x="56" y="48" font-size="14" fill="#606a7c">paper.css</text>
+<rect x="368" y="22" width="43" height="23" rx="12" fill="#685bc3"/><circle cx="399" cy="33.5" r="8.5" fill="white"/></g>
+<g transform="translate(65 316)">
+<rect width="430" height="66" rx="8" fill="#f6f7fa"/>
+<path d="M16 24h10l4 4h12v17H16z" fill="none" stroke="#756ab5" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="28" font-size="16" font-weight="600">Reference</text><text x="56" y="48" font-size="14" fill="#606a7c">compact.css</text>
+<rect x="368" y="22" width="43" height="23" rx="12" fill="#bac2cf"/><circle cx="380" cy="33.5" r="8.5" fill="white"/></g>
+<rect x="540" y="85" width="500" height="325" rx="15" fill="white"/>
+<text x="576" y="131" font-size="15" fill="#697586">Articles  /  Field notes</text>
+<text x="576" y="188" font-size="28" font-weight="600" fill="#267e74">The rhythm of a page</text>
+<path d="M576 207H1004" stroke="#abcfc8"/>
+<g font-size="18"><text x="576" y="249">Spacing gives each idea room to breathe.</text><text x="576" y="281">Headings make it easier to return to a thought.</text></g>
+<path d="M578 311V370" stroke="#42968c" stroke-width="4"/>
+<text x="597" y="347" font-size="19" font-style="italic" fill="#426661">A familiar layout for every article in a series.</text>
+</g></svg>

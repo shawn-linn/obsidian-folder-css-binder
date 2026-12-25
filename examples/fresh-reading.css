@@ -1,0 +1,20 @@
+/* 文件夹样式示例。请在「文件夹样式」中绑定，无需全局开启。 */
+:scope .markdown-preview-view.markdown-rendered,
+:scope .markdown-source-view.mod-cm6 {
+  --line-height-normal: 1.8;
+  --p-spacing: 1.2em;
+  --blockquote-border-color: #42968c;
+  --fresh-title: #267e74;
+}
+:scope.folder-styles-dark .markdown-preview-view,
+:scope.folder-styles-dark .markdown-source-view.mod-cm6 {
+  --fresh-title: #83cfc4;
+}
+:scope .markdown-preview-view.markdown-rendered h2,
+:scope .markdown-source-view .cm-header-2 {
+  color: var(--fresh-title) !important;
+}
+:scope .markdown-preview-view.markdown-rendered h2 {
+  border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent) !important;
+  padding-bottom: 0.35em !important;
+}
