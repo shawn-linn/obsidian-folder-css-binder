@@ -1,6 +1,6 @@
 # Privacy · 隐私说明
 
-Folder Styles lists folders, checks open note paths, reads the names of CSS snippets and reads the selected local stylesheets. It checks the enabled snippets in the vault’s appearance settings. It saves folder paths, CSS filenames and rule switches in the plugin’s own `data.json`. Synced vault settings may include that file.
+Folder CSS Binder lists folders, checks open note paths, reads the names of CSS snippets and reads the selected local stylesheets. It checks the enabled snippets in the vault’s appearance settings. It saves folder paths, CSS filenames and rule switches in the plugin’s own `data.json`. Synced vault settings may include that file.
 
 The plugin has no analytics or network client. It does not read note bodies or edit Markdown. A CSS file can still request external resources through URLs. Review snippets before using them. Do not publish your settings file.
 

@@ -1,4 +1,4 @@
-# Folder Styles · 文件夹样式
+# Folder CSS Binder · 文件夹样式
 
 **让每个文件夹，都拥有属于自己的阅读体验。**  [English](README.en.md) · [示例 CSS](examples/fresh-reading.css) · [更新记录](CHANGELOG.md)
 
@@ -10,7 +10,7 @@
 
 许多作者已经为自己的文章精心打磨过排版。读者可以用 Obsidian Web Clipper 保存网页，用批注插件记录疑问，再请 AI 参考网页的视觉层次、字体和配色生成 CSS。将同一系列的文章放进一个文件夹，就能共用一套样式。开始阅读新系列时，只需为新文件夹选择另一份 CSS。
 
-Folder Styles 负责管理这些绑定，让不同系列保留各自的阅读体验，减少反复调整全局样式的时间。
+Folder CSS Binder 负责管理这些绑定，让不同系列保留各自的阅读体验，减少反复调整全局样式的时间。
 
 ## 使用场景
 
@@ -36,23 +36,25 @@ Folder Styles 负责管理这些绑定，让不同系列保留各自的阅读体
 
 ## 安装
 
-1. 从 仓库首页的 **Releases** 下载 `folder-styles.zip`。请使用发布附件，GitHub 自动生成的源码包目录结构不同。
-2. 解压到仓库的 `.obsidian/plugins/` 下，确认文件位置为 `.obsidian/plugins/folder-styles/main.js` 和同级的 `manifest.json`。使用自定义配置目录时替换 `.obsidian`。
-3. 重新加载 Obsidian，在「设置 → 第三方插件」启用 **Folder Styles**。这是手动安装的社区插件，请在信任代码后启用。
+1. 从仓库首页的 **Releases** 下载 `folder-css-binder.zip`。请使用发布附件，GitHub 自动生成的源码包目录结构不同。
+2. 解压到仓库的 `.obsidian/plugins/` 下，确认文件位置为 `.obsidian/plugins/folder-css-binder/main.js` 和同级的 `manifest.json`。使用自定义配置目录时替换 `.obsidian`。
+3. 重新加载 Obsidian，在「设置 → 第三方插件」启用 **Folder CSS Binder**。这是手动安装的社区插件，请在信任代码后启用。
+
+**从 2.0.0 升级**　旧版 ID 与另一个社区插件冲突。仅当旧目录的 manifest.json 确认为本项目的 Folder Styles 2.0.0 时，停用旧版并将自己的 data.json 复制到新目录。请勿覆盖其他插件的配置。
 
 ## 第一次绑定
 
 1. 将 [fresh-reading.css](examples/fresh-reading.css) 复制到仓库的 `.obsidian/snippets/`，保持它在「设置 → 外观 → CSS 样式代码片段」中**关闭**。全局启用会让它影响其他文件夹。
-2. 打开「设置 → Folder Styles」，点「刷新 → 添加绑定」，选择一个文件夹和 `fresh-reading.css`。
+2. 打开「设置 → Folder CSS Binder」，点「刷新 → 添加绑定」，选择一个文件夹和 `fresh-reading.css`。
 3. 选择是否包含子文件夹，点击「保存」。打开有二级标题的笔记，在阅读视图查看青绿色标题和细分隔线。
 4. 想叠加样式时，再添加一条绑定。删除绑定会保留笔记和 CSS 文件。
 
 ## 兼容性与限制
 
-面向桌面版 Obsidian，需支持原生 CSS `@scope` 的渲染引擎。设置界面使用中文。仅针对 Markdown 窗格，画布、侧栏等应用界面不在范围内。样式冲突遵循 CSS 层叠规则，同等优先级时后加载的样式优先。
+面向 Obsidian 桌面版 1.5.0 及以上版本，需支持原生 CSS `@scope` 的渲染引擎。设置界面使用中文。仅针对 Markdown 窗格，画布、侧栏等应用界面不在范围内。样式冲突遵循 CSS 层叠规则，同等优先级时后加载的样式优先。
 
 建议用 `:scope` 表示当前笔记窗格。支持普通样式、`@media`、`@supports` 和 `@container`，跳过 `@import`、`@font-face` 和 `@keyframes` 等全局指令。针对整个应用设计的主题可能需要调整。外部改名、离线移动或 CSS 文件改名后，请检查并编辑对应规则。
 
 ## 项目声明
 
-独立社区项目，由 AI 辅助开发。请只使用信任的 CSS。详见 [隐私说明](PRIVACY.md)、[项目声明与风险](DISCLAIMER.md) 和 [MIT 许可证](LICENSE)。
+独立社区项目，由 AI 辅助开发。插件无需账号、付费或联网，不收集遥测数据，只读取仓库内的配置和样式。CSS 引用的外部资源可能发起请求，请只使用信任的 CSS。详见 [隐私说明](PRIVACY.md)、[项目声明与风险](DISCLAIMER.md) 和 [MIT 许可证](LICENSE)。

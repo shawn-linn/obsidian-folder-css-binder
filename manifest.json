@@ -1,9 +1,9 @@
 {
-  "id": "folder-styles",
-  "name": "Folder Styles",
-  "version": "2.0.0",
+  "id": "folder-css-binder",
+  "name": "Folder CSS Binder",
+  "version": "2.0.1",
   "minAppVersion": "1.5.0",
   "description": "Bind CSS snippets to note folders, include subfolders, and follow folder renames.",
-  "author": "Folder Styles contributors",
+  "author": "Folder CSS Binder contributors",
   "isDesktopOnly": true
 }

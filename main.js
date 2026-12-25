@@ -165,7 +165,7 @@ class FolderTab extends PluginSettingTab {
       p = this.plugin;
     el.empty();
     new Setting(el)
-      .setName("文件夹样式")
+      .setName("文件夹与 CSS 绑定")
       .setHeading()
       .addButton((b) =>
         b.setButtonText("刷新").onClick(async () => {
@@ -266,7 +266,7 @@ class FolderTab extends PluginSettingTab {
   }
 }
 
-module.exports = class FolderStyles extends Plugin {
+module.exports = class FolderCSSBinder extends Plugin {
   async onload() {
     const { workspace, vault } = this.app;
     this.dir = vault.configDir + "/snippets";
